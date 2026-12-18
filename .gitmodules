@@ -17,3 +17,7 @@
 	path = glm
 	url = ../../g-truc/glm
 	branch = master
+[submodule "zlib"]
+	path = zlib
+	url = ../../cpp-port/zlib
+	branch = main
