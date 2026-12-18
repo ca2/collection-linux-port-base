@@ -1,6 +1,3 @@
-[submodule "id3lib"]
-	path = id3lib
-	url = ../../cpp-port/id3lib
 [submodule "unac"]
 	path = unac
 	url = ../../cpp-port/unac
@@ -9,14 +6,6 @@
 	path = stb
 	url = ../../cpp-port/stb
 	branch = main
-[submodule "tinyobjloader"]
-	path = tinyobjloader
-	url = ../../cpp-port/tiny-tinyobjloader
-	branch = main
-[submodule "glm"]
-	path = glm
-	url = ../../g-truc/glm
-	branch = master
 [submodule "zlib"]
 	path = zlib
 	url = ../../cpp-port/zlib
